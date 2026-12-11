@@ -18,5 +18,9 @@
     "quotes",
     "receptionist"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://nomissedjobs.ca/contact",
+  "repository": "https://github.com/sudipta456-lab/nomissedjobs-claude-plugin",
+  "documentationUrl": "https://nomissedjobs.ca/claude",
+  "termsOfServiceUrl": "https://nomissedjobs.ca/terms"
 }
