@@ -1,0 +1,10 @@
+{
+  "name": "nomissedjobs-office",
+  "displayName": "NoMissedJobs Office",
+  "version": "1.0.0",
+  "description": "Daily routines for trades and home-service shops on NoMissedJobs: a morning briefing, missed-call follow-up, chasing unpaid invoices and drafting a quote from a call. Uses the NoMissedJobs connector.",
+  "author": {"name": "2808845 Alberta Inc. (operating as NoMissedJobs)", "url": "https://nomissedjobs.ca"},
+  "homepage": "https://nomissedjobs.ca/claude",
+  "license": "MIT",
+  "keywords": ["trades", "field service", "jobs", "invoices", "quotes", "receptionist"]
+}
